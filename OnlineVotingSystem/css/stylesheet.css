@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF3E0;
+}
+
+/* ================= ADMIN HEADER ================= */
+.admin-header {
+    position: relative;
+    padding: 20px 40px;
+    background: #FFF3E0;
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* LOGOUT BUTTON */
+.admin-logout-btn {
+    position: absolute;
+    right: 40px;
+    top: 20px;
+    background-color: #E67E22;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.admin-logout-btn:hover {
+    background-color: #d35400;
+}
+
+/* ================= ADMIN CONTAINER ================= */
+.admin-container {
+    padding: 20px 40px;
+}
+
+/* BOX LAYOUT */
+.admin-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+/* ================= FORMS ================= */
+.admin-form input,
+.admin-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* ADD BUTTON */
+.btn-add {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* ================= CANDIDATE ROW ================= */
+.candidate-row {
+    display: flex;
+    align-items: flex-start;
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.candidate-thumb {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    margin-right: 15px;
+}
+
+.candidate-admin-info {
+    flex: 1;
+}
+
+.candidate-admin-info textarea {
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* EDIT + DELETE BUTTON */
+.btn-edit {
+    background: #3498db;
+    color: white;
+    padding: 6px 20px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 5px;
+}
+
+.btn-delete {
+    background: #c0392b;
+    color: white;
+    padding: 6px 20px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 5px;
+}
